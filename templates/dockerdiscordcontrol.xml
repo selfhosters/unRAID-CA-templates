@@ -16,13 +16,13 @@ Homepage: https://ddc.bot</Overview>
   <Category>Tools:Utilities</Category>
   <WebUI>http://[IP]:[PORT:9374]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/templates/dockerdiscordcontrol.xml</TemplateURL>
-  <Icon>https://ddc.bot/favicon.png</Icon>
-  <Screenshot>https://ddc.bot/status1.png</Screenshot>
-  <Screenshot>https://ddc.bot/control1.png</Screenshot>
-  <Screenshot>https://ddc.bot/webui1.png</Screenshot>
-  <Screenshot>https://ddc.bot/webui2.png</Screenshot>
-  <Screenshot>https://ddc.bot/commands.png</Screenshot>
-  <Screenshot>https://ddc.bot/task1.png</Screenshot>
+  <Icon>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/dockerdiscordcontrol-icon.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/dockerdiscordcontrol-screenshot.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/dockerdiscordcontrol-screenshot-2.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/dockerdiscordcontrol-screenshot-3.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/dockerdiscordcontrol-screenshot-4.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/dockerdiscordcontrol-screenshot-5.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/dockerdiscordcontrol-screenshot-6.png</Screenshot>
   <DonateText>Support DDC Development</DonateText>
   <DonateLink>https://buymeacoffee.com/dockerdiscordcontrol</DonateLink>
   <Requires>Docker socket access for container management. Create a Discord bot token before first use.</Requires>

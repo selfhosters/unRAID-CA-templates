@@ -16,5 +16,5 @@ This is a containerized build of the fantastic program by philippe44 called AirC
 [br][br]&#xD;
 For the most part this container needs nothing more than to launch it using Host networking.</Overview>
   <Category>MediaServer:Video MediaServer:Music MediaServer:Other Status:Stable</Category>
-  <Icon>https://i.imgur.com/hatCnm0.png</Icon>
+  <Icon>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/airconnect-icon.png</Icon>
 </Container>
