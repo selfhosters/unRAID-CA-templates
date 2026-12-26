@@ -20,7 +20,7 @@
 	# This specific setup increase the security of the seafile instance as the admin just need to forward 2 ports to the host: the WebGUI for the Seafile Server and the Notification Server port. 
 </Overview>
   <Category>Backup: Cloud:</Category>
-  <Icon>https://cdn.icon-icons.com/icons2/1381/PNG/512/seafile_93931.png</Icon>
+  <Icon>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/seafile-notification-server-icon.png</Icon>
   <Requires>Requires a separate MySQL or MariaDB database.</Requires>
   <Config Name="Base directory" Target="/shared" Default="/mnt/user/appdata/Seafile/notification-server/config" Mode="rw" Description="Config file storage" Type="Path" Display="always-hide" Required="true" Mask="false">/mnt/user/appdata/Seafile/notification-server/config</Config>
   <Config Name="Logs directory" Target="/shared/logs" Default="/mnt/user/appdata/Seafile/notification-server/logs" Mode="rw" Description="Log file storage" Type="Path" Display="always-hide" Required="true" Mask="false">/mnt/user/appdata/Seafile/notification-server/logs</Config>
