@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Enramada Community</Name>
+  <Repository>ghcr.io/sharpccess/enramada-community:v0.84.4</Repository>
+  <Registry>https://github.com/sharpccess/Enramada-Community/pkgs/container/enramada-community</Registry>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/sharpccess/Enramada-Community/issues</Support>
+  <Project>https://github.com/sharpccess/Enramada-Community</Project>
+  <Overview>Self-hosted mind maps that look alive — full visual editor, maps stored only on your server. AGPL-3.0, no accounts, no telemetry, no database.</Overview>
+  <Category>Productivity:</Category>
+  <WebUI>http://[IP]:[PORT:80]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/templates/enramada-community.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/templates/img/enramada-community.png</Icon>
+  <Config Name="WebUI" Target="80" Default="8080" Mode="tcp" Description="Container Port: 80" Type="Port" Display="always" Required="true" Mask="false">8080</Config>
+  <Config Name="App Data" Target="/var/lib/enramada" Default="/mnt/user/appdata/enramada-community" Mode="rw" Description="" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/enramada-community</Config>
+  <Config Name="ENRAMADA_DATA_DIR" Target="ENRAMADA_DATA_DIR" Default="/var/lib/enramada" Mode="" Description="" Type="Variable" Display="advanced" Required="true" Mask="false">/var/lib/enramada</Config>
+</Container>
