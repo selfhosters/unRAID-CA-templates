@@ -8,7 +8,7 @@
   <Privileged>false</Privileged>
   <Support>https://unpackerr.zip</Support>
   <Project>https://github.com/Unpackerr/unpackerr</Project>
-  <Icon>https://unpackerr.zip/img/logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/unpackerr-icon.png</Icon>
   <Category>Tools: MediaApp:Video MediaApp:Music MediaApp:Books</Category>
   <Overview>
 Unpackerr extracts completed downloads for Sonarr, Radarr, Lidarr, Readarr, and folder watches. &#xD;

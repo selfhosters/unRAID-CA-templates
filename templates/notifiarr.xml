@@ -13,7 +13,7 @@
   <WebUI>http://[IP]:[PORT:5454]/</WebUI>
   <ExtraParams>--hostname notifiarr</ExtraParams>
   <TemplateURL>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/templates/notifiarr.xml</TemplateURL>
-  <Icon>https://notifiarr.com/images/logo/notifiarr.png</Icon>
+  <Icon>https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/images/notifiarr-icon.png</Icon>
   <Overview>
 Official Notifiarr Client &#xD;
 This application provides the gateway for media requests to your starr application. https://Notifiarr.com &#xD;
